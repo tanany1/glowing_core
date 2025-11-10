@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'dart:async'; // Used for the 2-second delay
 import 'dart:math'; // Used for shuffling questions and confetti
 // --- FIX: Corrected package typo ---
-import 'package:confetti/confetti.dart'; // For the celebration!
+import 'package:confetti/confetti.dart';
+import 'package:gif/gif.dart'; // For the celebration!
 // --- END FIX ---
 
 void main() {
@@ -52,7 +53,7 @@ const List<QuizQuestion> _allQuestions = [
       'Vaccines, Rare\nDiseases, Oncology',
       'Orthopedics',
       'Dentistry',
-      'Surgery'
+      'Surgery',
     ],
     correctAnswerIndex: 0,
   ),
@@ -66,7 +67,7 @@ const List<QuizQuestion> _allQuestions = [
     options: [
       'Vaccines, Immunology, Oncology',
       'Diabetes',
-      'Established Products'
+      'Established Products',
     ],
     correctAnswerIndex: 0,
   ),
@@ -123,7 +124,7 @@ const List<QuizQuestion> _allQuestions = [
       'Multiple Myeloma',
       'Myeloid Mutation',
       'Muscle Mass',
-      'Monoclonal Marker'
+      'Monoclonal Marker',
     ],
     correctAnswerIndex: 0,
   ),
@@ -133,7 +134,7 @@ const List<QuizQuestion> _allQuestions = [
       'The disease came\nback after treatment',
       'The disease never existed',
       'The patient is fully cured',
-      'The diagnosis changed'
+      'The diagnosis changed',
     ],
     correctAnswerIndex: 0,
   ),
@@ -143,7 +144,7 @@ const List<QuizQuestion> _allQuestions = [
       'Prolong survival and\ncontrol disease',
       'Cure patients',
       'Avoid blood tests',
-      'Reduce weight'
+      'Reduce weight',
     ],
     correctAnswerIndex: 0,
   ),
@@ -153,7 +154,7 @@ const List<QuizQuestion> _allQuestions = [
       'Eligible patients to\nextend remission',
       'Only pain relief',
       'Kids only',
-      'Temporary benefit'
+      'Temporary benefit',
     ],
     correctAnswerIndex: 0,
   ),
@@ -163,7 +164,7 @@ const List<QuizQuestion> _allQuestions = [
       'Bone marrow is crowded\nby myeloma cells',
       'Iron is too high',
       'Blood is thick',
-      'Platelets are low'
+      'Platelets are low',
     ],
     correctAnswerIndex: 0,
   ),
@@ -173,23 +174,28 @@ const List<QuizQuestion> _allQuestions = [
       'Tumor eats away bone',
       'Calcium is too low',
       'Exercise is avoided',
-      'Food intake decreases'
+      'Food intake decreases',
     ],
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
     question: 'Monoclonal antibodies like Sarclisa work by:',
     options: [
-      'Targeting specific cancer cells',
+      'Targeting specific\ncancer cells',
       'Increasing sugar',
       'Killing all cells',
-      'Boosting blood flow'
+      'Boosting blood flow',
     ],
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
     question: 'Sarclisa is given via:',
-    options: ['Intravenous infusion', 'Oral tablet', 'Skin patch', 'Subcutaneous'],
+    options: [
+      'Intravenous infusion',
+      'Oral tablet',
+      'Skin patch',
+      'Subcutaneous',
+    ],
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
@@ -245,7 +251,7 @@ const List<QuizQuestion> _allQuestions = [
       'Dynamic Nerve Acid',
       'Deoxyribonucleic Acid',
       'Double Nucleus Atom',
-      'Dense Nitrogen Area'
+      'Dense Nitrogen Area',
     ],
     correctAnswerIndex: 1,
   ),
@@ -293,7 +299,12 @@ const List<QuizQuestion> _allQuestions = [
   ),
   QuizQuestion(
     question: 'Who wrote “Romeo and Juliet”?',
-    options: ['Charles Dickens', 'William Shakespeare', 'Mark Twain', 'Victor Hugo'],
+    options: [
+      'Charles Dickens',
+      'William Shakespeare',
+      'Mark Twain',
+      'Victor Hugo',
+    ],
     correctAnswerIndex: 1,
   ),
   QuizQuestion(
@@ -357,7 +368,7 @@ const List<QuizQuestion> _allQuestions = [
       'Vincent Van Gogh',
       'Leonardo da Vinci',
       'Pablo Picasso',
-      'Michelangelo'
+      'Michelangelo',
     ],
     correctAnswerIndex: 1,
   ),
@@ -413,7 +424,12 @@ const List<QuizQuestion> _allQuestions = [
   ),
   QuizQuestion(
     question: 'What does Wi-Fi stand for?',
-    options: ['Wireless Fidelity', 'Wide Fiber', 'Web Finder', 'Wave Frequency'],
+    options: [
+      'Wireless Fidelity',
+      'Wide Fiber',
+      'Web Finder',
+      'Wave Frequency',
+    ],
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
@@ -472,9 +488,9 @@ const List<QuizQuestion> _allQuestions = [
     question: 'The phrase “breakthrough” means:',
     options: [
       'Giving up',
-      'Making sudden strong progress',
+      'Making sudden\nstrong progress',
       'Going forward',
-      'Taking a nap'
+      'Taking a nap',
     ],
     correctAnswerIndex: 2, // Following doc
   ),
@@ -489,7 +505,7 @@ const List<QuizQuestion> _allQuestions = [
       'Doing it fast',
       'Doing it right and accurately',
       'Doing it loudly',
-      'Doing it randomly'
+      'Doing it randomly',
     ],
     correctAnswerIndex: 0, // Following doc
   ),
@@ -504,7 +520,8 @@ const List<QuizQuestion> _allQuestions = [
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
-    question: 'When everything seems impossible but you keep pushing, that’s called:',
+    question:
+        'When everything seems impossible but you keep pushing, that’s called:',
     options: ['Power of will', 'Power outage', 'Burnout', 'Timeout'],
     correctAnswerIndex: 0,
   ),
@@ -516,10 +533,10 @@ const List<QuizQuestion> _allQuestions = [
   QuizQuestion(
     question: 'Sarclisa belongs to which class of drugs?',
     options: [
-      'Tyrosine kinase inhibitors',
+      'Tyrosine kinase\ninhibitors',
       'Monoclonal antibodies',
       'Proteasome inhibitors',
-      'Immunomodulators'
+      'Immunomodulators',
     ],
     correctAnswerIndex: 1,
   ),
@@ -529,7 +546,7 @@ const List<QuizQuestion> _allQuestions = [
       'Faster infusion rate',
       'Its ability to break through\nresistance in multiple myeloma',
       'Lower cost',
-      'Oral administration'
+      'Oral administration',
     ],
     correctAnswerIndex: 1,
   ),
@@ -539,27 +556,28 @@ const List<QuizQuestion> _allQuestions = [
       'Healthy plasma cells',
       'Myeloma cells',
       'Red blood cells',
-      'Platelets'
+      'Platelets',
     ],
     correctAnswerIndex: 1,
   ),
   QuizQuestion(
-    question: 'The key differentiator of Sarclisa among CD38 antibodies is its:',
+    question:
+        'The key differentiator of Sarclisa among CD38 antibodies is its:',
     options: [
       'Cost advantage',
-      'Unique binding site and strong ADCC activity',
+      'Unique binding site\n& strong ADCC activity',
       'Oral formulation',
-      'Faster metabolism'
+      'Faster metabolism',
     ],
     correctAnswerIndex: 1,
   ),
   QuizQuestion(
     question: 'What does the “Lisa” in Sarclisa stand for?',
     options: [
-      'It’s short for “Life-saving antibody”',
-      'It was named after a patient',
-      'It’s derived from “Isatuximab”',
-      'It stands for “Limited Side-effects”'
+      'It’s short for\n“Life-saving antibody”',
+      'It was named\nafter a patient',
+      'It’s derived\nfrom “Isatuximab”',
+      'It stands for\n“Limited Side-effects”',
     ],
     correctAnswerIndex: 2,
   ),
@@ -567,37 +585,37 @@ const List<QuizQuestion> _allQuestions = [
     question: 'To be “Fast and Curious” means:',
     options: [
       'Taking shortcuts',
-      'Acting with speed and learning mindset',
+      'Acting with speed\n& learning mindset',
       'Skipping steps',
-      'Ignoring details'
+      'Ignoring details',
     ],
     correctAnswerIndex: 1,
   ),
   QuizQuestion(
     question: 'The real secret to breakthrough power is:',
     options: [
-      'Connection between purpose, people, and performance',
+      'Connection between purpose,\npeople, and performance',
       'Product Power',
       'Budget size',
-      'Luck'
+      'Luck',
     ],
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
     question:
-    'You’re in a race. You pass the person in second place. What position are you in now?',
+        'You’re in a race. You pass the person in second place. What position are you in now?',
     options: ['First', 'Second', 'Third', 'Last'],
     correctAnswerIndex: 1,
   ),
   QuizQuestion(
     question:
-    'What comes once in a minute, twice in a moment, but never in a thousand years?',
+        'What comes once in a minute, twice in a moment, but never in a thousand years?',
     options: ['The letter M', 'A heartbeat', 'A miracle', 'A month'],
     correctAnswerIndex: 0,
   ),
   QuizQuestion(
     question:
-    'If 5 machines take 5 minutes to make 5 parts, how long do 100 machines take to make 100 parts?',
+        'If 5 machines take 5 minutes to make 5 parts, how long do 100 machines take to make 100 parts?',
     options: ['5 minutes', '10 minutes', '20 minutes', '100 minutes'],
     correctAnswerIndex: 0,
   ),
@@ -608,33 +626,29 @@ const List<QuizQuestion> _allQuestions = [
   ),
   QuizQuestion(
     question: 'Which is heavier: 1 kg of steel or 1 kg of cotton?',
-    options: [
-      'Steel',
-      'Cotton',
-      'Both weigh the same',
-      'Depends on humidity'
-    ],
+    options: ['Steel', 'Cotton', 'Both weigh the same', 'Depends on humidity'],
     correctAnswerIndex: 2,
   ),
   QuizQuestion(
-    question: 'If you rearrange the letters “POWER,” you get a word that means:',
+    question:
+        'If you rearrange the letters “POWER,” you get a word that means:',
     options: [
       'Ropew',
       'Lower',
       'Rewpo',
-      'None — “POWER” is already the strongest word'
+      'None — “POWER” is already the strongest word',
     ],
     correctAnswerIndex: 3,
   ),
   QuizQuestion(
     question:
-    'A car travels 60 km at 60 km/h and returns at 120 km/h. What’s the average speed?',
+        'A car travels 60 km at 60 km/h and returns at 120 km/h. What’s the average speed?',
     options: ['80 km/h', '90 km/h', '75 km/h', '100 km/h'],
     correctAnswerIndex: 2, // Following doc's answer
   ),
   QuizQuestion(
     question:
-    'You only have one match and enter a dark room with a lamp, a candle, and a fireplace. What do you light first?',
+        'You only have one match and enter a dark room with a lamp, a candle, and a fireplace. What do you light first?',
     options: ['Candle', 'Lamp', 'Match', 'Fireplace'],
     correctAnswerIndex: 2,
   ),
@@ -656,8 +670,10 @@ class MyApp extends StatelessWidget {
             backgroundColor: Colors.white.withOpacity(0.2),
             foregroundColor: Colors.white,
             padding: const EdgeInsets.symmetric(vertical: 16.0),
-            textStyle:
-            const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+            textStyle: const TextStyle(
+              fontSize: 16,
+              fontWeight: FontWeight.w500,
+            ),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(12),
             ),
@@ -709,8 +725,9 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   void initState() {
     super.initState();
-    _confettiController =
-        ConfettiController(duration: const Duration(seconds: 10));
+    _confettiController = ConfettiController(
+      duration: const Duration(seconds: 10),
+    );
     _startNewRound();
   }
 
@@ -745,7 +762,7 @@ class _MyHomePageState extends State<MyHomePage> {
     if (_isAnswerDisabled) return; // Prevent multiple taps
 
     final currentQuestion =
-    _currentRoundQuestions[_currentQuestionIndexInRound];
+        _currentRoundQuestions[_currentQuestionIndexInRound];
     final bool isCorrect = selectedIndex == currentQuestion.correctAnswerIndex;
 
     setState(() {
@@ -798,46 +815,25 @@ class _MyHomePageState extends State<MyHomePage> {
               // --- Top 2/3 for the Image ---
               AnimatedSwitcher(
                 duration: const Duration(milliseconds: 500),
-                transitionBuilder:
-                    (Widget child, Animation<double> animation) {
+                transitionBuilder: (Widget child, Animation<double> animation) {
                   return FadeTransition(opacity: animation, child: child);
                 },
                 child: Container(
                   // Use a key to make the AnimatedSwitcher recognize the change
-                  // **MODIFICATION:** Key is now based on number of correct answers
                   key: ValueKey<int>(_correctAnswersInRound),
                   width: double.infinity,
                   color: Colors.grey.shade200,
-                  // **MODIFICATION:** Image path is now from _progressImages
-                  child: Image.asset(
-                    _progressImages[_correctAnswersInRound],
+                  // --- MODIFICATION: Replaced Image.asset with Gif ---
+                  child: Gif(
+                    image: AssetImage(_progressImages[_correctAnswersInRound]),
                     fit: BoxFit.cover,
-                    errorBuilder: (context, error, stackTrace) {
-                      // This error builder is helpful if you forget
-                      // to add images to pubspec.yaml
-                      return const Center(
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Icon(
-                              Icons.error_outline,
-                              color: Colors.red,
-                              size: 48,
-                            ),
-                            Text(
-                              'Error loading image',
-                              style: TextStyle(color: Colors.red),
-                            ),
-                            Text(
-                              'Did you add it to assets/images/\nand pubspec.yaml?',
-                              textAlign: TextAlign.center,
-                              style: TextStyle(color: Colors.red),
-                            )
-                          ],
-                        ),
-                      );
-                    },
+                    // This is the magic property to play it only once:
+                    autostart: Autostart.once,
+                    // Shows a loading spinner while the GIF loads
+                    placeholder: (context) =>
+                        const Center(child: CircularProgressIndicator()),
                   ),
+                  // --- END MODIFICATION ---
                 ),
               ),
               // --- Bottom 1/3 for the Quiz ---
@@ -873,11 +869,7 @@ class _MyHomePageState extends State<MyHomePage> {
           confettiController: _confettiController,
           blastDirectionality: BlastDirectionality.explosive,
           shouldLoop: false,
-          colors: const [
-            Colors.purple,
-            Colors.red,
-            Colors.orange,
-          ],
+          colors: const [Colors.purple, Colors.red, Colors.orange],
         ),
       ],
     );
@@ -890,7 +882,7 @@ class _MyHomePageState extends State<MyHomePage> {
       return const Center(child: CircularProgressIndicator());
     }
     final currentQuestion =
-    _currentRoundQuestions[_currentQuestionIndexInRound];
+        _currentRoundQuestions[_currentQuestionIndexInRound];
 
     return Column(
       // --- MODIFICATION: Changed spacing to be tighter ---
@@ -900,20 +892,22 @@ class _MyHomePageState extends State<MyHomePage> {
         Text(
           currentQuestion.question,
           // --- MODIFICATION: Added white color ---
-          style: Theme.of(context)
-              .textTheme
-              .headlineSmall
-              ?.copyWith(color: Colors.white),
+          style: Theme.of(
+            context,
+          ).textTheme.headlineSmall?.copyWith(color: Colors.white),
           // --- END MODIFICATION ---
           textAlign: TextAlign.center,
         ),
         // Options
         GridView.count(
-          crossAxisCount: 2, // 2 buttons per row
-          shrinkWrap: true, // To make it work inside a Column
+          crossAxisCount: 2,
+          // 2 buttons per row
+          shrinkWrap: true,
+          // To make it work inside a Column
           mainAxisSpacing: 10,
           crossAxisSpacing: 10,
-          childAspectRatio: 3, // Adjust button aspect ratio
+          childAspectRatio: 3,
+          // Adjust button aspect ratio
           children: List.generate(currentQuestion.options.length, (index) {
             // --- NEW BUTTON COLOR LOGIC ---
             // --- MODIFICATION: Changed default colors for new background ---
@@ -923,8 +917,8 @@ class _MyHomePageState extends State<MyHomePage> {
 
             if (_selectedAnswerIndex == index) {
               // This is the button the user just pressed
-              bool isCorrect = _selectedAnswerIndex ==
-                  currentQuestion.correctAnswerIndex;
+              bool isCorrect =
+                  _selectedAnswerIndex == currentQuestion.correctAnswerIndex;
               if (isCorrect) {
                 // --- MODIFICATION: Updated hex color per your request ---
                 buttonColor = const Color(0xFFF2725C); // Your orange color
@@ -967,8 +961,9 @@ class _MyHomePageState extends State<MyHomePage> {
           'Question ${_currentQuestionIndexInRound + 1} / 10',
           // --- END MODIFICATION ---
           // --- MODIFICATION: Added white color ---
-          style:
-          Theme.of(context).textTheme.bodyLarge?.copyWith(color: Colors.white),
+          style: Theme.of(
+            context,
+          ).textTheme.bodyLarge?.copyWith(color: Colors.white),
           // --- END MODIFICATION ---
         ),
       ],
@@ -996,10 +991,9 @@ class _MyHomePageState extends State<MyHomePage> {
             'Your score is $_scoreInRound / 10',
             // --- END MODIFICATION ---
             // --- MODIFICATION: Added white color ---
-            style: Theme.of(context)
-                .textTheme
-                .headlineSmall
-                ?.copyWith(color: Colors.white),
+            style: Theme.of(
+              context,
+            ).textTheme.headlineSmall?.copyWith(color: Colors.white),
             // --- END MODIFICATION ---
           ),
           const SizedBox(height: 30),
